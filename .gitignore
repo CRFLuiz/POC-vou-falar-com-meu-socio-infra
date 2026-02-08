@@ -1,0 +1,10 @@
+# volumes - Comentado para permitir persistência de configurações (ex: grafana/nginx) no repo, se necessário.
+# Cuidado para não commitar dados de banco (postgres_data)!
+volumes/postgres_data/
+volumes/redis_data/
+volumes/nginx/certs/
+.env
+.env.*
+!.env.example
+infra-tools/aws/
+infra-tools/awscliv2.zip
